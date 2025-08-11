@@ -1,0 +1,14 @@
+# Calendar & Reminder App
+
+A Python desktop application using Tkinter and tkcalendar that allows users to add, view, and delete reminders with popup notifications.
+
+## Features
+- Date highlighting (current date in blue, reminder dates in yellow)
+- Add, View, and Delete reminders
+- Popup notifications when reminders are due
+- Saves reminders in a JSON file
+
+## Installation
+Install dependencies:
+```bash
+pip install tkcalendar plyer
